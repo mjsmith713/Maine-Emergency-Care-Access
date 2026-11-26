@@ -1,0 +1,17 @@
+county_clean,pop_total,pct_age65_plus,nearest_ed_name,road_dist_ed_km,total_ems_ed_min,nearest_trauma_name,total_ems_trauma_min,area_outside_30min_pct,rural_ems_vulnerability_idx
+Aroostook,67351,25.8,Northern Light A.R. Gould Hospital,57.7,62.4,Northern Light Eastern Maine Medical Ctr,243.6,50.9,94.5
+Piscataquis,17486,28.9,Northern Light C.A. Dean Hospital,61.1,65.5,Northern Light Eastern Maine Medical Ctr,148.3,52.4,87.5
+Franklin,30828,23.5,Franklin Memorial Hospital,55.2,60.2,Central Maine Medical Center (CMMC),122.7,56.0,76.2
+Somerset,51313,23.4,Northern Light C.A. Dean Hospital,37.0,44.2,Northern Light Eastern Maine Medical Ctr,149.7,62.9,68.4
+Washington,31555,26.7,Down East Community Hospital,38.9,45.8,Northern Light Eastern Maine Medical Ctr,115.5,35.3,68.1
+Knox,40977,27.6,Pen Bay Medical Center,19.9,29.1,Northern Light Eastern Maine Medical Ctr,112.8,19.5,57.0
+Oxford,59905,23.7,Rumford Hospital,22.3,31.2,Central Maine Medical Center (CMMC),81.1,24.8,51.3
+York,218586,22.1,Southern Maine Health Care (Biddeford),20.4,29.5,Maine Medical Center (Portland),57.2,9.0,45.9
+Lincoln,36507,29.8,LincolnHealth Miles Campus,4.9,15.8,Central Maine Medical Center (CMMC),75.3,2.9,45.1
+Penobscot,155312,20.4,Penobscot Valley Hospital,15.5,25.2,Northern Light Eastern Maine Medical Ctr,85.7,18.7,45.0
+Waldo,40620,24.8,Waldo County General Hospital,13.7,23.6,Northern Light Eastern Maine Medical Ctr,64.2,0.0,44.9
+Sagadahoc,37513,24.1,Mid Coast Hospital,16.0,25.6,Central Maine Medical Center (CMMC),53.1,0.0,44.3
+Cumberland,310230,19.8,Northern Light Mercy Hospital,21.8,30.7,Maine Medical Center (Portland),31.3,0.0,41.6
+Hancock,56526,26.9,Northern Light Maine Coast Hospital,6.1,16.9,Northern Light Eastern Maine Medical Ctr,58.0,15.8,41.3
+Kennebec,127259,21.9,MaineGeneral Medical Center (Alfond Ctr),6.9,17.6,Central Maine Medical Center (CMMC),67.3,0.0,38.8
+Androscoggin,113765,19.1,Central Maine Medical Center (CMMC),9.1,19.5,Central Maine Medical Center (CMMC),19.5,0.0,31.8
